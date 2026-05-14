@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca 405 — Leitura com clima de boteco</title>
+  <meta name="description" content="Biblioteca online com estética de bar brasileiro. Pegue um livro, puxe uma cadeira e fique à vontade." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Stencil+One&family=Special+Elite&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===================== CABEÇALHO / FACHADA DE BAR ===================== -->
+  <header class="fachada">
+    <div class="luzinhas"></div>
+    <div class="letreiro">
+      <span class="letreiro-pisca">★</span>
+      <h1>Biblioteca <span class="num">405</span></h1>
+      <span class="letreiro-pisca">★</span>
+    </div>
+    <p class="subfachada">— Aberto 24h · Leitura gelada · Wi-Fi grátis —</p>
+
+    <nav class="menu">
+      <a href="#inicio">Início</a>
+      <a href="#estante">Estante</a>
+      <a href="#cardapio">Categorias</a>
+      <a href="#favoritos">Favoritos <span id="contador-fav" class="badge">0</span></a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="inicio" class="hero">
+    <div class="hero-conteudo">
+      <h2>Pegue um livro,<br/>puxe uma cadeira<br/>e fique à vontade.</h2>
+      <p>A <strong>Biblioteca 405</strong> é uma biblioteca online com clima de boteco brasileiro. Os livros estão empilhados nos caixotes, o letreiro está aceso e a leitura tá gelada. Chega mais.</p>
+      <a href="#estante" class="botao-placa">Ver estante →</a>
+    </div>
+    <div class="hero-mesa">
+      <div class="guarda-sol"></div>
+      <div class="mesa"><span>RESERVADO<br/>PRA VOCÊ</span></div>
+    </div>
+  </section>
+
+  <!-- ===================== CARDÁPIO DE LEITURAS ===================== -->
+  <section id="cardapio" class="cardapio">
+    <div class="cardapio-placa">
+      <h3>Cardápio de Leituras</h3>
+      <p class="risco"></p>
+      <ul>
+        <li><span class="item">Romance</span><span class="pontilhado"></span><span class="desc">livros pra se envolver</span></li>
+        <li><span class="item">Ficção</span><span class="pontilhado"></span><span class="desc">histórias pra viajar</span></li>
+        <li><span class="item">Tecnologia</span><span class="pontilhado"></span><span class="desc">conhecimento pra programar ideias</span></li>
+        <li><span class="item">Educação</span><span class="pontilhado"></span><span class="desc">aquela aula que vale a pena</span></li>
+        <li><span class="item">Literatura Brasileira</span><span class="pontilhado"></span><span class="desc">clássicos da nossa cultura</span></li>
+      </ul>
+      <p class="rodape-cardapio">★ serviço não incluso · sirva-se à vontade ★</p>
+    </div>
+  </section>
+
+  <!-- ===================== ESTANTE ===================== -->
+  <section id="estante" class="estante">
+    <div class="estante-cabecalho">
+      <h3>A Estante de Caixotes</h3>
+      <p>Cada categoria, uma pilha. Cada livro, uma rodada.</p>
+    </div>
+
+    <div class="controles">
+      <input type="text" id="busca" placeholder="🔎 Procurar livro pelo título..." />
+      <div class="filtros" id="filtros">
+        <button class="filtro ativo" data-cat="todos">Todos</button>
+        <button class="filtro" data-cat="romance">Romance</button>
+        <button class="filtro" data-cat="ficcao">Ficção</button>
+        <button class="filtro" data-cat="tecnologia">Tecnologia</button>
+        <button class="filtro" data-cat="educacao">Educação</button>
+        <button class="filtro" data-cat="brasileira">Lit. Brasileira</button>
+      </div>
+    </div>
+
+    <div id="grade-livros" class="grade-livros"></div>
+  </section>
+
+  <!-- ===================== FAVORITOS ===================== -->
+  <section id="favoritos" class="favoritos">
+    <h3>Sua Mesa de Favoritos</h3>
+    <p>Os livros que você separou pra ler com a próxima rodada.</p>
+    <div id="grade-favoritos" class="grade-livros"></div>
+  </section>
+
+  <!-- ===================== MODAL DE DETALHES ===================== -->
+  <div id="modal" class="modal escondido">
+    <div class="modal-conteudo">
+      <button class="fechar" id="fechar-modal">✕</button>
+      <div id="modal-corpo"></div>
+    </div>
+  </div>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer id="contato" class="rodape">
+    <div class="parede-caixotes"></div>
+    <div class="rodape-info">
+      <h4>Biblioteca 405</h4>
+      <p>Leitura com clima de boteco brasileiro.</p>
+      <p class="contatos">
+        📷 <a href="#">@biblioteca405</a> &nbsp;·&nbsp;
+        ✉️ <a href="#">contato@biblioteca405.com.br</a>
+      </p>
+      <p class="copy">© 2026 — Sirva-se à vontade.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
